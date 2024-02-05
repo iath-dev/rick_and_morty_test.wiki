@@ -35,15 +35,15 @@ Con estos simples pasos se puede ejecutar la aplicación de forma local.
 Para la estructura del código me base en una aplicación de *Material* y bloc para gestionar el estado de la aplicación.
 La aplicación está dividida en carpetas siguiendo la siguiente estructura:
 
-- **theme: ** Esta carpeta contiene la clase donde se define la clase del tema junto al archivo de colores que obtuve de la herramienta de [Material Theme Builder](https://m3.material.io/theme-builder)
-- **bloc: ** En esta carpeta esta la implementación del gestor de estado.
-- **config: ** Alberga los datos de configuración y las variables de entorno.
-- **helpers: ** Contiene los códigos de apoyo para la aplicación, en este proyecto solo contiene el **delegate** del buscador.
-- **models: ** Aquí se albergan los modelos para los datos, un ejemplo de es el modelo de la respuesta que se recibe del api que es utilizada para convertir el texto de respuesta en un objeto.
-- **router: ** Esta carpeta contiene una clase que contiene los datos necesarios para implementar el router de la aplicación.
-- **screens: ** Aquí se encuentra los widgets que se utilizan para las pantallas de la aplicación.
-- **services:** En esta carpeta se encuentra la clase que consume la API de Rick & Morty.
-- **widgets: ** Por último esta la carpeta que contiene los widgets creados para la aplicación.
+- **theme**: Esta carpeta contiene la clase donde se define la clase del tema junto al archivo de colores que obtuve de la herramienta de [Material Theme Builder](https://m3.material.io/theme-builder)
+- **bloc**: En esta carpeta esta la implementación del gestor de estado.
+- **config**: Alberga los datos de configuración y las variables de entorno.
+- **helpers**: Contiene los códigos de apoyo para la aplicación, en este proyecto solo contiene el **delegate** del buscador.
+- **models**: Aquí se albergan los modelos para los datos, un ejemplo de es el modelo de la respuesta que se recibe del api que es utilizada para convertir el texto de respuesta en un objeto.
+- **router**: Esta carpeta contiene una clase que contiene los datos necesarios para implementar el router de la aplicación.
+- **screens**: Aquí se encuentra los widgets que se utilizan para las pantallas de la aplicación.
+- **services**: En esta carpeta se encuentra la clase que consume la API de Rick & Morty.
+- **widgets**: Por último esta la carpeta que contiene los widgets creados para la aplicación.
 
 ### Librerías
 
